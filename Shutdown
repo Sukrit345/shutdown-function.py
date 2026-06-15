@@ -1,0 +1,9 @@
+import time
+a = input('Do you want to shutdown macOS?(YES/NO): ')
+b = int(input('Enter delay: '))
+if a == 'YES':
+    time.sleep(0.4)
+    print('Shutting down windows' + '.' * b)
+    
+else:
+    print('Macintosh active')
